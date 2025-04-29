@@ -43,5 +43,12 @@ conseil : Pensez à paramétrer les variables d'environnement nécessaires en la
 
 ```
 
+Now try the following to check installation:
+
+`hmmsearch -h`
+
+
+
+
 
 
