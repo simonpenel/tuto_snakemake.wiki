@@ -11,9 +11,18 @@ uv init
 uv add snakemake
 ```
 
-In this project, we would like to search for proteins containing some domains in several organisms and get a summary of the results.
-We will use hmm tools to search for domains.
+# Project
  
 Snakemake workflows are defined in terms of rules that define how to create output files from input files. Dependencies between the rules are determined automatically, creating a DAG (directed acyclic graph) of jobs.
+
+In this project, we would like to search for proteins containing some domains in several organisms and get a summary of the results.
+We will use hmm tools to search for domains.to
+
+First of all we will create a Snakemake workflow to build the hmm profiles
+
+## 'hmm build' workflow
+
+
+
 
 
